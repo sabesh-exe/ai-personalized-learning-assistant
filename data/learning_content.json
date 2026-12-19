@@ -1,0 +1,122 @@
+{
+  "python_basics": {
+    "title": "Python Basics",
+    "category": "Programming",
+    "difficulty": 1,
+    "duration_hours": 2,
+    "prerequisites": [],
+    "description": "Variables, data types, conditionals, loops, and functions.",
+    "learning_style_preference": "Visual",
+    "tags": ["python", "syntax", "fundamentals", "loops", "functions"]
+  },
+  "data_structures": {
+    "title": "Python Data Structures & Algorithms",
+    "category": "Programming",
+    "difficulty": 1,
+    "duration_hours": 3,
+    "prerequisites": ["python_basics"],
+    "description": "Lists, dictionaries, sets, tuples, sorting, and searching basics.",
+    "learning_style_preference": "Kinesthetic",
+    "tags": ["python", "lists", "dicts", "algorithms", "problem-solving"]
+  },
+  "python_intermediate": {
+    "title": "Python Intermediate",
+    "category": "Programming",
+    "difficulty": 2,
+    "duration_hours": 3,
+    "prerequisites": ["python_basics"],
+    "description": "Object-oriented programming, decorators, generators, and file handling.",
+    "learning_style_preference": "Reading/Writing",
+    "tags": ["python", "oop", "decorators", "generators", "files"]
+  },
+  "python_advanced": {
+    "title": "Python Advanced",
+    "category": "Programming",
+    "difficulty": 3,
+    "duration_hours": 4,
+    "prerequisites": ["python_intermediate"],
+    "description": "Metaclasses, concurrency, async/await, profiling, and optimization.",
+    "learning_style_preference": "Kinesthetic",
+    "tags": ["python", "async", "metaclasses", "performance", "concurrency"]
+  },
+  "data_wrangling": {
+    "title": "Data Analysis with Pandas & NumPy",
+    "category": "Data Science",
+    "difficulty": 1,
+    "duration_hours": 3,
+    "prerequisites": ["python_basics"],
+    "description": "DataFrames, arrays, cleaning missing values, grouping, and aggregation.",
+    "learning_style_preference": "Kinesthetic",
+    "tags": ["pandas", "numpy", "data-cleaning", "eda", "aggregation"]
+  },
+  "data_visualization": {
+    "title": "Data Visualization & Storytelling",
+    "category": "Data Science",
+    "difficulty": 2,
+    "duration_hours": 2,
+    "prerequisites": ["data_wrangling"],
+    "description": "Designing informative charts, distributions, and dashboards.",
+    "learning_style_preference": "Visual",
+    "tags": ["visualization", "charts", "storytelling", "eda", "metrics"]
+  },
+  "statistics_ml": {
+    "title": "Statistics & Probability for AI",
+    "category": "Data Science",
+    "difficulty": 2,
+    "duration_hours": 3,
+    "prerequisites": ["data_wrangling"],
+    "description": "Distributions, hypothesis testing, correlation, and Bayes theorem.",
+    "learning_style_preference": "Reading/Writing",
+    "tags": ["statistics", "probability", "hypothesis-testing", "bayes", "math"]
+  },
+  "ml_basics": {
+    "title": "Machine Learning Basics",
+    "category": "Machine Learning",
+    "difficulty": 2,
+    "duration_hours": 3,
+    "prerequisites": ["python_intermediate", "data_wrangling"],
+    "description": "Supervised and unsupervised learning, train/test split, and evaluation.",
+    "learning_style_preference": "Auditory",
+    "tags": ["ml", "regression", "classification", "clustering", "scikit-learn"]
+  },
+  "ml_advanced": {
+    "title": "Machine Learning Advanced",
+    "category": "Machine Learning",
+    "difficulty": 3,
+    "duration_hours": 4,
+    "prerequisites": ["ml_basics", "statistics_ml"],
+    "description": "Ensemble methods, SVM, feature engineering, and hyperparameter tuning.",
+    "learning_style_preference": "Reading/Writing",
+    "tags": ["ml", "ensembles", "svm", "tuning", "feature-engineering"]
+  },
+  "nlp_basics": {
+    "title": "Natural Language Processing",
+    "category": "NLP",
+    "difficulty": 2,
+    "duration_hours": 3,
+    "prerequisites": ["ml_basics"],
+    "description": "Text preprocessing, tokenization, TF-IDF, sentiment analysis, and embeddings.",
+    "learning_style_preference": "Auditory",
+    "tags": ["nlp", "text", "tokenization", "embeddings", "sentiment"]
+  },
+  "dl_basics": {
+    "title": "Deep Learning Basics",
+    "category": "Deep Learning",
+    "difficulty": 3,
+    "duration_hours": 4,
+    "prerequisites": ["ml_basics"],
+    "description": "Neural networks, backpropagation, activation functions, and CNNs.",
+    "learning_style_preference": "Visual",
+    "tags": ["deep-learning", "neural-networks", "cnn", "backpropagation"]
+  },
+  "recommender_systems": {
+    "title": "Building Recommendation Systems",
+    "category": "Machine Learning",
+    "difficulty": 3,
+    "duration_hours": 4,
+    "prerequisites": ["ml_basics", "data_wrangling"],
+    "description": "Content-based filtering, collaborative filtering, and hybrid personalization.",
+    "learning_style_preference": "Kinesthetic",
+    "tags": ["recommendations", "personalization", "similarity", "hybrid", "ml"]
+  }
+}
